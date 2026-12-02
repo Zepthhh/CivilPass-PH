@@ -36,3 +36,9 @@ input, select, button { max-width: 100%; }
   .bottom-nav { gap: 2px; padding-top: 6px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
+
+/* The theme class is on the root element itself, so set its colors directly. */
+html.dark { color-scheme: dark; background-color: #020617; color: #f1f5f9; }
+.dark input, .dark select, .dark textarea { color: #f1f5f9; }
+.dark input::placeholder, .dark textarea::placeholder { color: #cbd5e1; opacity: 1; }
+.dark .text-red-600 { color: #fca5a5; }
