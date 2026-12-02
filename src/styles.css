@@ -42,3 +42,9 @@ html.dark { color-scheme: dark; background-color: #020617; color: #f1f5f9; }
 .dark input, .dark select, .dark textarea { color: #f1f5f9; }
 .dark input::placeholder, .dark textarea::placeholder { color: #cbd5e1; opacity: 1; }
 .dark .text-red-600 { color: #fca5a5; }
+
+/* Logo depth and gentle motion */
+.brand-emblem { width: 52px; height: 52px; flex: none; display: grid; place-items: center; border-radius: 15px; background: linear-gradient(145deg, #182b58, #080f25); box-shadow: 0 6px 14px rgb(13 44 111 / .3), inset 0 1px 1px rgb(255 255 255 / .16); perspective: 250px; }
+.brand-emblem img { width: 46px; height: 46px; object-fit: contain; filter: drop-shadow(0 3px 3px rgb(0 0 0 / .4)); animation: emblem-float 5s ease-in-out infinite; }
+@keyframes emblem-float { 0%, 100% { transform: translateY(0) rotateY(-6deg); } 50% { transform: translateY(-2px) rotateY(6deg); } }
+@media (prefers-reduced-motion: reduce) { .brand-emblem img { animation: none; } }
